@@ -1,0 +1,23 @@
+# Binaries
+geth
+*.exe
+
+# Node data
+nodes/*/chaindata/
+nodes/*/triecache/
+nodes/*/ethash/
+nodes/*/geth.ipc
+nodes/*/LOCK
+nodes/*/nodekey
+
+# Logs
+logs/
+*.log
+
+# Secrets
+.env
+passwords/
+keystores/
+
+# OS
+.DS_Store
